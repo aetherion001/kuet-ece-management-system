@@ -1,0 +1,43 @@
+KUET ECE - STRUCTURED DEPARTMENT PROFILE
+
+institution=Khulna University of Engineering & Technology (KUET)
+institution_abbreviation=KUET
+department=Department of Electronics and Communication Engineering
+short_name=ECE
+country=Bangladesh
+address=Khulna-9203, Bangladesh
+current_departmental_head=Dr. Monir Hossen, SMIEEE, FIEB
+head_designation=Professor
+main_office_phone=+8802477733021, Ext-250
+current_department_email=head@ece.kuet.ac.bd
+faculty_directory=https://kuet.ac.bd/ece/faculty
+university_website=https://www.kuet.ac.bd/
+
+# Source notes
+established=2001 (the older department About page specifies 01 October 2001)
+location_note=An older ECE About page lists the New Academic Building, Block 3, Ground and 1st Floor. Confirm room/building details with the current office before visiting.
+degrees_listed=B.Sc. Engineering, M.Sc., Ph.D.
+undergraduate_program_note=An older ECE About page describes a four-year, eight-term B.Sc. Engg. in Electronics & Communication Engineering.
+annual_intake_note=An older ECE About page says about 60 undergraduate students per year; verify current intake from the latest admission/curriculum notices.
+
+OFFICIAL CURRENT FACULTY CATEGORIES
+Departmental Head: Dr. Monir Hossen, SMIEEE, FIEB (Professor)
+Professors: Dr. Md. Faruque Hossain; Dr. A. B. M. Aowlad Hossain; Dr. Md. Foisal Hossain; Dr. Pallab Kumar Choudhury; Dr. Sk. Shariful Alam; Dr. Sheikh Md. Rabiul Islam
+Assistant Professors: Shah Muhammad Azmat Ullah; Mushfiqur Rahman Masuk; Naymur Rahman; Nawaz Talukder Sanglap; Md. Minhajul Islam Arnab; Shafrin Sultana
+Lecturers: Aysha Tabassum; Farhana Akter Ritu; Laila Arjumand Zannat; Md. Ashikul Islam
+Faculty listed on leave: Dr. Md. Mostafizur Rahman; MD. Foysal; Nazifa Tabassum; Md. Ebtidaul Karim; Arif Hossan; Md. Khorshed Alom
+
+RESEARCH AREAS MENTIONED BY THE DEPARTMENT
+Computational electromagnetics and optics; computational models for biological systems; nanoscale modelling and fabrication; bio-MEMS; numerical solutions of nonlinear PDEs; magnetic-field sensors and superconductivity; signal and image processing; motion-capture systems; signals and systems; multimedia communications; biomedical engineering; RF and microwave engineering; antenna design; optoelectronics; optical-fibre communication; broadband mobile communications; device fabrication, modelling and simulation; VLSI and nanotechnology; solid-state devices; power electronics.
+
+LABORATORIES MENTIONED BY AN OLDER ECE DEPARTMENT PAGE
+Microwave and Antenna Laboratory; Communication System Laboratory; Electronics Circuit Device & Design Laboratory; Digital System Design & Signal Processing Laboratory; Microprocessor & Control Laboratory; Computer Centre.
+
+SOURCES
+1. Current KUET ECE faculty directory: https://kuet.ac.bd/ece/faculty (accessed 2026-10-26; individual profiles show last update 2026-09-04).
+2. KUET profile for Dr. Monir Hossen: https://kuet.ac.bd/ece/mhossen
+3. KUET profile for Dr. Md. Faruque Hossain: https://kuet.ac.bd/ece/fhossain
+4. Older ECE About page for history, degrees, labs and research areas: https://kuetece2k16.wixsite.com/kuetece/about
+
+DATA QUALITY NOTE
+The teacher names, designations, emails, and leave category above follow KUET's current public faculty directory at the date noted. Other profile fields are included only when shown on a KUET-hosted page reviewed for this file; blank fields mean not found in the reviewed public profile. The older About page is labelled as older because some figures and location details may have changed. This file is a public-profile reference, not an official personnel record.

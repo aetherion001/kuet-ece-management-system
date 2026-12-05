@@ -1,0 +1,26 @@
+# KUET ECE faculty directory snapshot collected 2026-10-26.
+# name|designation|email|office_phone|office|research|profile_url|status
+# Blank fields mean the current public directory/profile did not list that detail here.
+Dr. Monir Hossen, SMIEEE, FIEB|Professor (Departmental Head)|mhossen@ece.kuet.ac.bd|+88041769468 Ext. 257|Room ECE 209, Block C, Academic Building 1|Optical networks; PON; hybrid networks; wireless sensor networks; VANET; IoT; UAV|https://kuet.ac.bd/ece/mhossen|Current KUET faculty directory; profile last updated 2026-09-04
+Dr. Md. Faruque Hossain|Professor|fhossain@ece.kuet.ac.bd|+880 41 769471 Ext. 251||Optoelectronics; numerical computation; applied electromagnetics; integrated optical devices; biosensors; optofluidic systems|https://kuet.ac.bd/ece/fhossain|Current KUET faculty directory; profile last updated 2026-09-04
+Dr. A. B. M. Aowlad Hossain|Professor|aowlad0403@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/draowlad|Current KUET faculty directory; verify profile for additional details
+Dr. Md. Foisal Hossain|Professor|foisal@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/foisal|Current KUET faculty directory; verify profile for additional details
+Dr. Pallab Kumar Choudhury|Professor|pallab@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/pallab|Current KUET faculty directory; verify profile for additional details
+Dr. Sk. Shariful Alam|Professor|ssalam@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/ssalam|Current KUET faculty directory; verify profile for additional details
+Dr. Sheikh Md. Rabiul Islam|Professor|robi@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/robi|Current KUET faculty directory; verify profile for additional details
+Shah Muhammad Azmat Ullah|Assistant Professor|azmat@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/azmat|Current KUET faculty directory; verify profile for additional details
+Mushfiqur Rahman Masuk|Assistant Professor|masuk@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/masuk|Current KUET faculty directory; verify profile for additional details
+Naymur Rahman|Assistant Professor|naymur@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/naymur|Current KUET faculty directory; verify profile for additional details
+Nawaz Talukder Sanglap|Assistant Professor|sanglap@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/sanglap|Current KUET faculty directory; verify profile for additional details
+Md. Minhajul Islam Arnab|Assistant Professor|arnab@ece.kuet.ac.bd|+880247773351-70 Ext. 253|Academic Building, Block C, ECE-303||https://kuet.ac.bd/ece/arnab|Current KUET faculty directory; profile last updated 2026-09-04
+Shafrin Sultana|Assistant Professor|shafrin337@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/shafrin337|Current KUET faculty directory; verify profile for additional details
+Aysha Tabassum|Lecturer|aysha@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/tabassum|Current KUET faculty directory; verify profile for additional details
+Farhana Akter Ritu|Lecturer|farhana@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/ritu|Current KUET faculty directory; verify profile for additional details
+Laila Arjumand Zannat|Lecturer|laila423@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/laila|Current KUET faculty directory; verify profile for additional details
+Md. Ashikul Islam|Lecturer|ashik@ece.kuet.ac.bd||Room 309, Block C, Academic Building 1||https://kuet.ac.bd/ece/ashikul|Current KUET faculty directory; profile last updated 2026-09-04
+Dr. Md. Mostafizur Rahman|Professor|mostafiz963@ece.kuet.ac.bd|02477733396|Northern University Bangladesh, Kawla Bazar, Asean City, Dhaka|Physiological signal analysis; antenna design; electromagnetic motion capture; mobile communication hazards; lightning surge impedance|https://kuet.ac.bd/ece/mostafiz963|Listed under Faculty on Leave in current KUET directory
+MD. Foysal|Assistant Professor|mdfoysal@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/mdfoysal|Listed under Faculty on Leave in current KUET directory; separate profile mentions machine learning, computer vision, AI in healthcare, medical image and signal analysis
+Nazifa Tabassum|Assistant Professor|nazifa.ece12@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/nazifaece|Listed under Faculty on Leave in current KUET directory
+Md. Ebtidaul Karim|Assistant Professor|ebtikarim@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/ebtikarim|Listed under Faculty on Leave in current KUET directory
+Arif Hossan|Assistant Professor|arifhossan@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/arifhossan|Listed under Faculty on Leave in current KUET directory
+Md. Khorshed Alom|Assistant Professor|khorshed@ece.kuet.ac.bd||||https://kuet.ac.bd/ece/khorshed|Listed under Faculty on Leave in current KUET directory

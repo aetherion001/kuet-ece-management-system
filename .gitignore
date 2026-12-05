@@ -1,0 +1,17 @@
+# Build outputs
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+kuet_ece_management
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backups
+*.bak
+*.tmp

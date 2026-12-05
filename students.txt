@@ -1,0 +1,1 @@
+# roll|registration_no|name|nickname|blood_group|phone|email|hometown|previous_college
